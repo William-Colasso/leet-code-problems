@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/William-Colasso/leet-code-problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/William-Colasso/leet-code-problems/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/William-Colasso/leet-code-problems/tree/master/0367-valid-perfect-square) |
+| [0633-sum-of-square-numbers](https://github.com/William-Colasso/leet-code-problems/tree/master/0633-sum-of-square-numbers) |
 ## String
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/William-Colasso/leet-code-problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/William-Colasso/leet-code-problems/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/William-Colasso/leet-code-problems/tree/master/0367-valid-perfect-square) |
+| [0633-sum-of-square-numbers](https://github.com/William-Colasso/leet-code-problems/tree/master/0633-sum-of-square-numbers) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/William-Colasso/leet-code-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/William-Colasso/leet-code-problems/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/William-Colasso/leet-code-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0633-sum-of-square-numbers](https://github.com/William-Colasso/leet-code-problems/tree/master/0633-sum-of-square-numbers) |
 ## String Matching
 |  |
 | ------- |
