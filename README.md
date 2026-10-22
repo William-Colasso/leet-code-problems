@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/William-Colasso/leet-code-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/William-Colasso/leet-code-problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/William-Colasso/leet-code-problems/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/William-Colasso/leet-code-problems/tree/master/0367-valid-perfect-square) |
 ## String
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/William-Colasso/leet-code-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/William-Colasso/leet-code-problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/William-Colasso/leet-code-problems/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/William-Colasso/leet-code-problems/tree/master/0367-valid-perfect-square) |
 ## Divide and Conquer
 |  |
 | ------- |
