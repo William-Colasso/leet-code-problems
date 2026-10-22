@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/William-Colasso/leet-code-problems/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/William-Colasso/leet-code-problems/tree/master/0067-add-binary) |
 ## String
 |  |
