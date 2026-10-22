@@ -19,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/William-Colasso/leet-code-problems/tree/master/0067-add-binary) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/William-Colasso/leet-code-problems/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/William-Colasso/leet-code-problems/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
