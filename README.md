@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/William-Colasso/leet-code-problems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/William-Colasso/leet-code-problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/William-Colasso/leet-code-problems/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/William-Colasso/leet-code-problems/tree/master/0070-climbing-stairs) |
 | [0367-valid-perfect-square](https://github.com/William-Colasso/leet-code-problems/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/William-Colasso/leet-code-problems/tree/master/0633-sum-of-square-numbers) |
 ## String
@@ -121,5 +122,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/William-Colasso/leet-code-problems/tree/master/0070-climbing-stairs) |
 | [3840-house-robber-v](https://github.com/William-Colasso/leet-code-problems/tree/master/3840-house-robber-v) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/William-Colasso/leet-code-problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
