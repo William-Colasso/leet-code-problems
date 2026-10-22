@@ -15,10 +15,9 @@ public:
         ListNode* curr = head->next;
         ListNode* last = head;
         while (curr != nullptr) {
-          
             if (last->val == curr->val) {
                 last->next = curr->next;
-                curr = last==nullptr ? nullptr : last->next;
+                curr = last->next;
             } else {
                 last = last->next;
                 curr = curr->next;
