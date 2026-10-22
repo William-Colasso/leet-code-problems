@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/William-Colasso/leet-code-problems/tree/master/0066-plus-one) |
 | [0724-find-pivot-index](https://github.com/William-Colasso/leet-code-problems/tree/master/0724-find-pivot-index) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/William-Colasso/leet-code-problems/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/William-Colasso/leet-code-problems/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/William-Colasso/leet-code-problems/tree/master/0724-find-pivot-index) |
+## Enumeration
+|  |
+| ------- |
+| [2778-sum-of-squares-of-special-elements](https://github.com/William-Colasso/leet-code-problems/tree/master/2778-sum-of-squares-of-special-elements) |
 <!---LeetCode Topics End-->
