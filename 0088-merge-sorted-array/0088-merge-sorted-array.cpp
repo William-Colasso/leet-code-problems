@@ -1,28 +1,25 @@
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
-        vector<int> res;
-        res.reserve(m + n);  // alocação exata, sem realocações
+        if (n == 0) return;  // nada a mesclar (e evita iteradores de vetor vazio)
 
-        int i = 0, j = 0;
-        while (i < m && j < n) {
-            if (nums1[i] <= nums2[j]) {
-                // Quantos elementos seguidos de nums1 são <= nums2[j]?
-                auto end = upper_bound(nums1.begin() + i, nums1.begin() + m, nums2[j]);
-                res.insert(res.end(), nums1.begin() + i, end);
-                i = end - nums1.begin();
+        int i = m - 1, j = n - 1, k = m + n - 1;
+
+        while (i >= 0 && j >= 0) {
+            if (nums1[i] > nums2[j]) {
+                int pos = upper_bound(nums1.begin(), nums1.begin() + (i + 1), nums2[j]) - nums1.begin();
+                int cnt = i + 1 - pos;
+                copy_backward(nums1.begin() + pos, nums1.begin() + (i + 1), nums1.begin() + (k + 1));
+                i -= cnt; k -= cnt;
             } else {
-                // Quantos elementos seguidos de nums2 são < nums1[i]?
-                auto end = lower_bound(nums2.begin() + j, nums2.begin() + n, nums1[i]);
-                res.insert(res.end(), nums2.begin() + j, end);
-                j = end - nums2.begin();
+                int pos = lower_bound(nums2.begin(), nums2.begin() + (j + 1), nums1[i]) - nums2.begin();
+                int cnt = j + 1 - pos;
+                copy(nums2.begin() + pos, nums2.begin() + (j + 1), nums1.begin() + (k - cnt + 1));
+                j -= cnt; k -= cnt;
             }
         }
 
-        // Sobras (só um dos lados ainda tem elementos)
-        res.insert(res.end(), nums1.begin() + i, nums1.begin() + m);
-        res.insert(res.end(), nums2.begin() + j, nums2.end());
-
-        nums1 = move(res);  // nums1 passa a ter exatamente m+n elementos
+        // Sobras de nums2 (os menores de todos) vão para o início
+        copy(nums2.begin(), nums2.begin() + (j + 1), nums1.begin());
     }
 };
