@@ -13,19 +13,15 @@
 class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
-        std::vector<int>* r = new std::vector<int>();
-
+        vector<int> r;
         treeToList(r,root);
-
-        return *r;
+        return r;
     }
 
-    void treeToList(vector<int>* r,TreeNode* branch) {
+    void treeToList(vector<int>& r,TreeNode* branch) {
         if(branch==nullptr) return;
-        if (branch->left != nullptr)
-            treeToList(r,branch->left);
-        r->push_back(branch->val);
-        if (branch->right != nullptr)
-            treeToList(r, branch->right);
+        treeToList(r,branch->left);
+        r.push_back(branch->val);
+        treeToList(r, branch->right);
     }
 };
