@@ -1,30 +1,28 @@
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
-        int len = m;  
-        int lo = 0;    
-        for (int j = 0; j < n; j++) {
-            int x = nums2[j];
-            int pos;
-            if (len == 0 || x >= nums1[len - 1]) {
-                pos = len;
+        vector<int> res;
+        res.reserve(m + n);  // alocação exata, sem realocações
+
+        int i = 0, j = 0;
+        while (i < m && j < n) {
+            if (nums1[i] <= nums2[j]) {
+                // Quantos elementos seguidos de nums1 são <= nums2[j]?
+                auto end = upper_bound(nums1.begin() + i, nums1.begin() + m, nums2[j]);
+                res.insert(res.end(), nums1.begin() + i, end);
+                i = end - nums1.begin();
+            } else {
+                // Quantos elementos seguidos de nums2 são < nums1[i]?
+                auto end = lower_bound(nums2.begin() + j, nums2.begin() + n, nums1[i]);
+                res.insert(res.end(), nums2.begin() + j, end);
+                j = end - nums2.begin();
             }
-          
-            else {
-                int l = lo, r = len - 1;
-                while (l < r) {
-                    int mid = l + (r - l) / 2;
-                    if (nums1[mid] <= x) l = mid + 1;  
-                    else r = mid;                     
-                }
-                pos = l; 
-            }
-            for (int k = len; k > pos; k--) {
-                nums1[k] = nums1[k - 1];
-            }
-            nums1[pos] = x;
-            len++;
-            lo = pos + 1;
         }
+
+        // Sobras (só um dos lados ainda tem elementos)
+        res.insert(res.end(), nums1.begin() + i, nums1.begin() + m);
+        res.insert(res.end(), nums2.begin() + j, nums2.end());
+
+        nums1 = move(res);  // nums1 passa a ter exatamente m+n elementos
     }
 };
