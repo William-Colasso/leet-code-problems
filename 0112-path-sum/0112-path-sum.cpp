@@ -13,19 +13,12 @@
 class Solution {
 public:
     bool hasPathSum(TreeNode* root, int targetSum) {
-        return hasPathSumAcumulated(root, 0, targetSum);
-    }
-
-    bool hasPathSumAcumulated(TreeNode* branch, int acumulated, int target) {
-
-        if (branch == nullptr)
+        if (root == nullptr)
             return false;
-        acumulated += branch->val;
-        if (acumulated == target && branch->left == nullptr &&
-            branch->right == nullptr)
-            return true;
-        else
-            return hasPathSumAcumulated(branch->left, acumulated, target) ||
-                   hasPathSumAcumulated(branch->right, acumulated, target);
+        if (root->left == nullptr && root->right == nullptr)
+            return root->val == targetSum;
+        int remaining = targetSum - root->val;
+        return hasPathSum(root->left, remaining) ||
+               hasPathSum(root->right, remaining);
     }
 };
