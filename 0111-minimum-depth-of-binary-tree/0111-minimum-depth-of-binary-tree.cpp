@@ -15,12 +15,14 @@ public:
 
     int minDepth(TreeNode* root) {
         if(root==nullptr) return 0;
-
+        
         int l = minDepth(root->left);
+        if(l==1) return 2;
         int r = minDepth(root->right);
-        if(l==0) return r+1;
-        if(r==0) return l +1;
+        if(r==1) return 2;
 
+        if(l==0) return r+1;
+        if(r==0) return l+1;
         return (l>r?r:l)+1;
     }
 
