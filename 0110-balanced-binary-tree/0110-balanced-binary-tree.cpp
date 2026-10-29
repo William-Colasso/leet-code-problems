@@ -24,9 +24,11 @@ public:
             return 0;
         
         int l = height( branch->left);
+        if(l==-1) return -1;
         int r = height( branch->right);
-
-        if(abs(l-r) >1 || l==-1 || r==-1) return -1;
+        if(r==-1) return -1;
+        
+        if(abs(l-r) >1) return -1;
 
 
 
