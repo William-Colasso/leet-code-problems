@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/William-Colasso/leet-code-problems/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/William-Colasso/leet-code-problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/William-Colasso/leet-code-problems/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/William-Colasso/leet-code-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0724-find-pivot-index](https://github.com/William-Colasso/leet-code-problems/tree/master/0724-find-pivot-index) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/William-Colasso/leet-code-problems/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/William-Colasso/leet-code-problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/William-Colasso/leet-code-problems/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/William-Colasso/leet-code-problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/William-Colasso/leet-code-problems/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/William-Colasso/leet-code-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3840-house-robber-v](https://github.com/William-Colasso/leet-code-problems/tree/master/3840-house-robber-v) |
 ## Memoization
 |  |
