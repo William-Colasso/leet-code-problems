@@ -13,7 +13,7 @@ public:
                 }
                 cols.push_back(rows[i - 2][j - 2] + rows[i - 2][j - 1]);
             }
-            rows.push_back(cols);
+            rows.push_back(std::move(cols));
         }
 
         return rows;
