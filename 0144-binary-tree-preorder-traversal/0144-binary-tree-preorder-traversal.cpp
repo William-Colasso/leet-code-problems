@@ -12,21 +12,19 @@
  */
 class Solution {
 public:
+    vector<int> c = {};
     vector<int> preorderTraversal(TreeNode* root) {
-        if (root == nullptr)
-   
-            return {};
-    
-        vector<int> c;
-        c.push_back(root->val);
-        vector<int> l = preorderTraversal(root->left);
-        c.insert(c.end(), l.begin(), l.end());
-        vector<int> r = preorderTraversal(root->right);
-        c.insert(c.end(), r.begin(), r.end());
 
+        preorderTraversalV(root);
         return c;
-
-        
     }
 
+    void preorderTraversalV(TreeNode* root) {
+        if (root == nullptr)
+
+            return;
+        c.push_back(root->val);
+        preorderTraversalV(root->left);
+        preorderTraversalV(root->right);
+    }
 };
