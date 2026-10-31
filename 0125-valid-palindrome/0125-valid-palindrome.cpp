@@ -19,12 +19,16 @@ public:
                 continue;
             }
 
-
-            if(tolower(l)!=tolower(r)) return false;
-            else{
+            if (l >= 'A' && l <= 'Z')
+                l += 32;
+            if (r >= 'A' && r <= 'Z')
+                r += 32;
+            if (l != r)
+                return false;
+           
                 i++;
                 j--;
-            }
+            
         }
         return true;
     }
